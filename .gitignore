@@ -1,0 +1,25 @@
+# Generated data, models, reports (regenerate by running the pipeline)
+data/
+models/
+reports/
+cloud_security.db
+*.joblib
+figures/
+
+# Dashboard chart copies (subset of figures/)
+static/charts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
